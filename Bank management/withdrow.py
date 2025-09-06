@@ -1,0 +1,15 @@
+from tkinter import *
+
+top = Tk()
+top.geometry("500x300")
+top.title("Withdraw")
+top.configure(bg="#e6f2ff")
+draw = Label(top, text="Withdraw", font=("Arial", 20,"bold"), background="#004080", foreground="white",)
+draw.pack(pady=20)
+dro = Label(top, text="Enter Amount:", font=("Arial", 20,"bold"), background="#004080", foreground="white")
+dro.pack(anchor="w", padx=20)
+withdraw = Entry(top, font=("Arial", 20,"bold"), width=10)
+withdraw.pack(pady=10)
+wdrow = Button(top, text="Confirm", font=("Arial", 20,"bold"), background="#004080", foreground="white")
+wdrow.pack(pady=20)
+top.mainloop()

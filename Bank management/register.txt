@@ -1,0 +1,1 @@
+{'accno': 6679, 'nameregister': 'ira', 'emailregister': 'ira', 'mobileregister': '12357', 'usernameregister': 'ira', 'passwordregister': 'ira', 'accbal': 1000}
